@@ -122,7 +122,7 @@ diff --git a/bsd/conf/files b/bsd/conf/files
 index 44274016a4cf..27cccab98c8e 100644
 --- a/bsd/conf/files
 +++ b/bsd/conf/files
-@@ -109,6 +109,51 @@ bsd/dev/munge.c 			optional config_requires_u32_munging
+@@ -109,6 +109,52 @@ bsd/dev/munge.c 			optional config_requires_u32_munging
  bsd/dev/unix_startup.c			standard
  
  bsd/dev/monotonic.c optional monotonic
@@ -147,6 +147,7 @@ index 44274016a4cf..27cccab98c8e 100644
 +bsd/dev/hakios.torch.c                   optional hakios_torch
 +bsd/dev/hakios.socinfo.c                 optional hakios_socinfo
 +bsd/dev/hakios.adreno.c                  optional hakios_adreno
++bsd/dev/hakios.adreno7.c                 optional hakios_adreno7
 +bsd/dev/hakios.haptic.c                  optional hakios_haptic
 +bsd/dev/hakios.virtio_input.c            optional hakios_virtio_input
 +bsd/dev/hakios.goodix.c                  optional hakios_goodix
